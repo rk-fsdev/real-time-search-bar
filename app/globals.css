@@ -1,13 +1,27 @@
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  background: white;
+  color: black;
+}
+
 .app {
   min-height: 100vh;
-  background: white;
   padding: 20px;
-  color: black;
 }
 
 .app-header {
   text-align: center;
-  color: black;
   margin-bottom: 40px;
 }
 
@@ -50,3 +64,4 @@
   color: black;
   line-height: 1.5;
 }
+
